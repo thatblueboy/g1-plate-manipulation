@@ -1,5 +1,11 @@
 # Advaitic · Robot Learning Assignment
 
+<p align="center">
+  <img src="report/videos/success-seed6000001-slot4.gif" width="320" alt="Selected ACT policy moving the plate from rack 1 to rack 2">
+  <br>
+  <em>Selected policy (ACT + 22 recoveries, 100k) in an evaluated episode: validation seed 6,000,001, source slot 4, success. Full-resolution video: <a href="report/videos/success-seed6000001-slot4.mp4"><code>report/videos/success-seed6000001-slot4.mp4</code></a>.</em>
+</p>
+
 Transfer one plate between two racks using a Unitree G1 in MuJoCo. Build a repeatable, observation-driven system, evaluate it honestly, and explain how you improved it.
 
 ## Running the submitted policy
