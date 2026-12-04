@@ -1,4 +1,4 @@
-# Advaitic · Robot Learning Assignment
+# Robot Learning Assignment
 
 <p align="center">
   <img src="report/videos/success-seed6000001-slot4.gif" width="320" alt="Selected ACT policy moving the plate from rack 1 to rack 2">
